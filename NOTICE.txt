@@ -1,0 +1,14 @@
+Mangalens mini · 1.0.0
+PaddlePaddle PP-OCRv5 mobile det and Korean mobile rec · Apache License 2.0
+https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_det_onnx
+https://huggingface.co/PaddlePaddle/korean_PP-OCRv5_mobile_rec_onnx
+Original ONNX model files. Character table derived from the supplied YAML.
+Facebook M2M100 418M · MIT · https://huggingface.co/facebook/m2m100_418M
+ONNX conversion by Xenova · https://huggingface.co/Xenova/m2m100_418M
+Revision 9c374f0b7aca709787cea97b047bfbbd1559d177
+Modified by MangaLens: identical tensor externalization and deduplication, dynamic integer output projection, generated BPE vocabulary index.
+ONNX Runtime Android 1.24.2 · Microsoft · MIT · https://github.com/microsoft/onnxruntime
+See APACHE.txt, MIT.txt, ORT.txt and third-party notices.
+Japanese reader · PaddlePaddle/PP-OCRv5_mobile_rec_onnx · Apache-2.0
+https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_rec_onnx/tree/ed152b8b495f84de93cda5709d768548a9127622
+Compact decoder returns the quantized last hidden state to a local vocabulary projection.
