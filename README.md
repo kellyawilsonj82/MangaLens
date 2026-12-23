@@ -1,26 +1,28 @@
 ![MangaLens 漫画翻译](banner.png)
 
-# MangaLens　v1.0.0
+# MangaLens　v1.0.1
 
 免费的安卓漫画实时翻译工具。让日语、韩语和英语对白直接在画面上显示为简体中文。
 
-[English](README_EN.md)　[官方网站](https://kellyawilsonj82.github.io/MangaLens/)　[版本发布](https://github.com/kellyawilsonj82/MangaLens/releases/tag/v1.0.0)　[安装说明](INSTALLATION.md)　[常见问题](FAQ.md)
+改善单张漫画静止时的自动翻译和密集对白识别。重新识别同一页时保留已有译文，减少闪烁。优化模型预热和暂停后的恢复。
+
+[English](README_EN.md)　[官方网站](https://kellyawilsonj82.github.io/MangaLens/)　[版本发布](https://github.com/kellyawilsonj82/MangaLens/releases/tag/v1.0.1)　[安装说明](INSTALLATION.md)　[常见问题](FAQ.md)
 
 <img src="full.png" width="84" alt="MangaLens">　<img src="mini.png" width="84" alt="Mangalens mini">
 
-### [MangaLens · v1.0.0 · 115.8 MiB](https://github.com/kellyawilsonj82/MangaLens/releases/download/v1.0.0/MangaLens-v1.0.0.apk)
+### [MangaLens · v1.0.1 · 115.9 MiB](https://github.com/kellyawilsonj82/MangaLens/releases/download/v1.0.1/MangaLens-v1.0.1.apk)
 
 Android 10+ · arm64-v8a, armeabi-v7a, x86, x86_64
 
-SHA-256　21a8e311d526a0170b13ee5cede0b5c3b1a3a997086a28c9cfc151367c9738d6
+SHA-256　9cb876620df68c4161e028f7074e234fe9fc60dbbc26db14cac8852910baef26
 
 签名证书　f23092761b4aeb351fe81a1e2d46c22dfbc7cc105434910390e8b922464ad42c
 
-### [Mangalens mini · v1.0.0 · 584.1 MiB](https://github.com/kellyawilsonj82/MangaLens/releases/download/v1.0.0/Mangalens-mini-v1.0.0.apk)
+### [Mangalens mini · v1.0.1 · 584.2 MiB](https://github.com/kellyawilsonj82/MangaLens/releases/download/v1.0.1/Mangalens-mini-v1.0.1.apk)
 
 Android 10+ · arm64-v8a, x86_64
 
-SHA-256　b8efe152845e922fdb8c040edf6c1818ecaa72154235083b34807e5a596e8543
+SHA-256　263ff19f82a6df090c2119f2aa96697201f8ac06c45686f89f3c946a23eed1a6
 
 签名证书　be2f6e7724250fc5732eddf2a2c92ddb5e8e2809572d60e1b763943422808f49
 
@@ -36,7 +38,7 @@ SHA-256　b8efe152845e922fdb8c040edf6c1818ecaa72154235083b34807e5a596e8543
 | Google 服务 | 使用 ML Kit | 无需 |
 | 首次下载语言包 | 需要 | 已内置 |
 | 断网首次使用 | 需先准备 | 支持 |
-| APK 大小 | 115.8 MiB | 584.1 MiB |
+| APK 大小 | 115.9 MiB | 584.2 MiB |
 | 推荐设备 | AI 需 ARM64 | 64 位安卓 |
 | 适合 | 希望复核复杂对白 | 希望开箱离线 |
 

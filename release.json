@@ -1,12 +1,12 @@
 [
   {
     "name": "MangaLens",
-    "version": "1.0.0",
-    "code": 10000,
+    "version": "1.0.1",
+    "code": 10001,
     "package": "lens.manga",
-    "filename": "MangaLens-v1.0.0.apk",
-    "bytes": 121470435,
-    "sha256": "21a8e311d526a0170b13ee5cede0b5c3b1a3a997086a28c9cfc151367c9738d6",
+    "filename": "MangaLens-v1.0.1.apk",
+    "bytes": 121503203,
+    "sha256": "9cb876620df68c4161e028f7074e234fe9fc60dbbc26db14cac8852910baef26",
     "certificate": "f23092761b4aeb351fe81a1e2d46c22dfbc7cc105434910390e8b922464ad42c",
     "minAndroid": 10,
     "abi": [
@@ -25,18 +25,18 @@
       "lens.manga.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
     ],
     "date": "2026-12-23",
-    "download": "https://github.com/kellyawilsonj82/MangaLens/releases/download/v1.0.0/MangaLens-v1.0.0.apk",
+    "download": "https://github.com/kellyawilsonj82/MangaLens/releases/download/v1.0.1/MangaLens-v1.0.1.apk",
     "summary": "三语转简体中文，竖排漫画和作品词库。可选本机 AI 精译。",
-    "size": "115.8 MiB"
+    "size": "115.9 MiB"
   },
   {
     "name": "Mangalens mini",
-    "version": "1.0.0",
-    "code": 10000,
+    "version": "1.0.1",
+    "code": 10001,
     "package": "lens.manga.mini",
-    "filename": "Mangalens-mini-v1.0.0.apk",
-    "bytes": 612511184,
-    "sha256": "b8efe152845e922fdb8c040edf6c1818ecaa72154235083b34807e5a596e8543",
+    "filename": "Mangalens-mini-v1.0.1.apk",
+    "bytes": 612527568,
+    "sha256": "263ff19f82a6df090c2119f2aa96697201f8ac06c45686f89f3c946a23eed1a6",
     "certificate": "be2f6e7724250fc5732eddf2a2c92ddb5e8e2809572d60e1b763943422808f49",
     "minAndroid": 10,
     "abi": [
@@ -50,8 +50,8 @@
       "android.permission.POST_NOTIFICATIONS"
     ],
     "date": "2026-12-23",
-    "download": "https://github.com/kellyawilsonj82/MangaLens/releases/download/v1.0.0/Mangalens-mini-v1.0.0.apk",
+    "download": "https://github.com/kellyawilsonj82/MangaLens/releases/download/v1.0.1/Mangalens-mini-v1.0.1.apk",
     "summary": "三语转简体中文，竖排漫画和作品词库。内置离线模型。",
-    "size": "584.1 MiB"
+    "size": "584.2 MiB"
   }
 ]
